@@ -1,0 +1,43 @@
+:root {
+    --discSize: 50px;
+    --fullSize: 600px;
+}
+
+body {
+    font-family: sans-serif;
+    margin: 0 auto;
+    max-width: var(--fullSize);
+}
+
+p {
+    text-align: left;
+}
+
+div {
+    justify-content: center;
+    padding: 10px;
+    text-align: center;
+}
+
+.disc {
+    border-radius: 50%;
+    display: inline-flex;
+    font-size: small;
+    height: var(--discSize);
+    line-height: var(--discSize);
+    margin: 10px;
+    text-align: center;
+    vertical-align: bottom;
+    width: var(--discSize);
+}
+
+#answers .disc, button {
+    cursor: pointer;
+}
+
+#answers, #bkgrnd, #result {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: var(--fullSize);
+    padding: 20px;
+}
