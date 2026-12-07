@@ -1,16 +1,22 @@
 :root {
     --discSize: 50px;
-    --fullSize: 600px;
+    --fullSize: 700px;
 }
 
 body {
     font-family: sans-serif;
+    font-size: 1rem;
     margin: 0 auto;
     max-width: var(--fullSize);
 }
 
 p {
     text-align: left;
+}
+
+button {
+    font-family: sans-serif;
+    font-size: 1rem;
 }
 
 div {
