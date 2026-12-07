@@ -8,7 +8,9 @@ let correct;
 let distance;
 
 let targetDisc = document.getElementById("target");
-let answers = document.getElementById("answers")
+let answers = document.getElementById("answers");
+
+let score = 0;
 
 function setColors() {
     clear();
@@ -48,10 +50,13 @@ function setColors() {
     }
 }
 
+
 function reveal(j) {
     let result = document.getElementById("result");
+    let sc = document.getElementById("score");
+    score += Number(distance);
     if (j == correct) {
-        result.innerText = "correct! distance: " + distance;
+        result.innerHTML = "<b>correct!</b>&nbsp;distance: " + distance;
 
         document.getElementById("target").innerText = target;
         for (let i = 0; i < numChoices; i++) {
@@ -60,9 +65,11 @@ function reveal(j) {
         }
 
     } else {
-        result.innerText = "not quite. distance: " + distance;
+        result.innerHTML = "not quite.&nbsp;distance: " + distance;
     };
+    sc.innerHTML = "score: " + score;
 }
+
 
 function clear() {
     answers.innerHTML = "";
@@ -81,4 +88,3 @@ function colorDistance(c1, c2) {
 document.addEventListener("DOMContentLoaded", () => {
 	setColors()
 })
-

@@ -5,7 +5,7 @@
 
 body {
     font-family: sans-serif;
-    font-size: 1rem;
+    font-size: 1.25rem;
     margin: 0 auto;
     max-width: var(--fullSize);
 }
@@ -16,11 +16,12 @@ p {
 
 button {
     font-family: sans-serif;
-    font-size: 1rem;
+    font-size: 1.25rem;
 }
 
 div {
     justify-content: center;
+    min-height: 30px;
     padding: 10px;
     text-align: center;
 }
@@ -41,9 +42,13 @@ div {
     cursor: pointer;
 }
 
-#answers, #bkgrnd, #result {
+#answers, #bkgrnd, #result, #score {
     display: flex;
     flex-wrap: wrap;
     max-width: var(--fullSize);
     padding: 20px;
+}
+
+#score {
+    color: gray;
 }
